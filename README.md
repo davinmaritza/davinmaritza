@@ -3,9 +3,6 @@
 Network Engineer at Phantomic Host, based in Bandung.  
 I work with Linux infrastructure, virtualization, and applied machine learning.
 
-**Projects**
-- [davion-ai](https://github.com/davinmaritza/davion-ai) — Cranial MRI diagnostic desktop app (Tauri, React, PyTorch)
-
 **Stack**  
 Python, Go, C#, TypeScript · Linux, Proxmox, Docker, AWS, WireGuard · PyTorch, FastAPI, React
 
