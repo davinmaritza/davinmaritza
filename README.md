@@ -1,7 +1,7 @@
 ### Davin Maritza
 
 Network Engineer at Phantomic Host, based in Bandung.  
-I work with Linux infrastructure, virtualization, and applied machine learning.
+AI Engineer guy 
 
 **Stack**  
 Python, Go, C#, TypeScript · Linux, Proxmox, Docker, AWS, WireGuard · PyTorch, FastAPI, React
