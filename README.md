@@ -1,15 +1,10 @@
-### Davin Maritza
+# Davin Maritza
 
-Network Engineer at Phantomic Host, based in Bandung.  
-AI Engineer guy 
+AI Engineer — Bandung.
 
-**Stack**  
-Python, Go, C#, TypeScript · Linux, Proxmox, Docker, AWS, WireGuard · PyTorch, FastAPI, React
+Membangun sistem AI: agent, LLM app, dan otomasi. Juga [MintDell](https://mintdell.com).
 
-**Credentials**
-- AWS Academy Graduate — Cloud Architecting & Cloud Foundations ([Credly](https://www.credly.com/users/davin-maritza-alfarrezal))
-- 1st Place, Artificial Intelligence — LKS SMK Bandung (2025)
-- 1st Place, Generative AI — Terampil di Awan / PwC & AWS (2024)
-- Gold Medal, Informatics — OSSI (2025)
-
-[davinn.net](https://davinn.net) · [admin@davinn.net](mailto:admin@davinn.net) · [LinkedIn](https://linkedin.com/in/davinmaritza)
+- Web: [davinn.net](https://davinn.net)
+- CV: [seinsui.cv](https://seinsui.cv)
+- Company: [mintdell.com](https://mintdell.com)
+- Hugging Face: [seinsui](https://huggingface.co/seinsui)
